@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotas + Lucro | GV Logística</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0d1117;
+color:white;
+}
+
+header{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#22c55e;
+}
+
+.logo span{
+color:#f59e0b;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1519003722824-194d4455a60c');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+max-width:800px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#161b22;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#22c55e;
+margin-bottom:15px;
+}
+
+.numeros{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.numero{
+background:#161b22;
+padding:30px;
+border-radius:15px;
+}
+
+.numero h2{
+font-size:50px;
+color:#22c55e;
+}
+
+.cta{
+background:linear-gradient(135deg,#16a34a,#15803d);
+text-align:center;
+}
+
+.cta h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+width:70px;
+height:70px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Rotas <span>+ Lucro</span><br>
+<small style="font-size:14px;color:white;">GV Logística</small>
+</div>
+
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#vantagens">Vantagens</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Mais Eficiência. Menos Custos.</h1>
+
+<p>
+Otimizamos rotas de transporte para reduzir consumo de combustível,
+diminuir tempo de entrega e aumentar a lucratividade da sua operação.
+</p>
+
+<a href="#contato" class="btn">
+Solicitar Análise Gratuita
+</a>
+
+</div>
+
+</section>
+
+<section id="servicos">
+
+<h2 class="titulo">Nossos Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🗺️ Otimização de Rotas</h3>
+<p>
+Planejamento inteligente para reduzir quilômetros rodados.
+</p>
+</div>
+
+<div class="card">
+<h3>⛽ Economia de Combustível</h3>
+<p>
+Rotas eficientes que diminuem o consumo e aumentam a margem de lucro.
+</p>
+</div>
+
+<div class="card">
+<h3>🚚 Entregas Mais Rápidas</h3>
+<p>
+Redução do tempo de deslocamento e eliminação de atrasos.
+</p>
+</div>
+
+<div class="card">
+<h3>📊 Indicadores e Relatórios</h3>
+<p>
+Monitoramento dos resultados e melhoria contínua da operação.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="vantagens">
+
+<h2 class="titulo">Resultados Reais</h2>
+
+<div class="numeros">
+
+<div class="numero">
+<h2 id="km">0</h2>
+<p>% menos quilômetros</p>
+</div>
+
+<div class="numero">
+<h2 id="comb">0</h2>
+<p>% economia combustível</p>
+</div>
+
+<div class="numero">
+<h2 id="tempo">0</h2>
+<p>% menos tempo entrega</p>
+</div>
+
+<div class="numero">
+<h2 id="lucro">0</h2>
+<p>% mais produtividade</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta" id="contato">
+
+<h2>Transforme sua Logística</h2>
+
+<p style="margin-bottom:30px;">
+Entre em contato agora mesmo e descubra quanto sua empresa pode economizar.
+</p>
+
+<a
+href="https://wa.me/5551999999999"
+target="_blank"
+class="btn"
+>
+Falar no WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Rotas + Lucro - GV Logística
+</p>
+
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/5551999999999"
+target="_blank"
+>
+📞
+</a>
+
+<script>
+
+function animar(id, valor){
+
+let atual = 0;
+
+let intervalo = setInterval(() => {
+
+atual++;
+
+document.getElementById(id).innerText = atual;
+
+if(atual >= valor){
+clearInterval(intervalo);
+}
+
+},20);
+
+}
+
+window.onload = () => {
+
+animar("km",30);
+animar("comb",25);
+animar("tempo",40);
+animar("lucro",35);
+
+}
+
+</script>
+
+</body>
+</html>
